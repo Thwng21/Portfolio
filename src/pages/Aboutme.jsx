@@ -1,6 +1,5 @@
 import React from "react";
 import Header from "../components/Header";
-import Footer from "../components/Footer";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FiHome, FiFolder, FiDownload } from "react-icons/fi";
@@ -83,11 +82,10 @@ const AboutMe = () => {
           </div>
         </motion.div>
 
-        {/* Resume link */}
+        {/* Resume download link */}
         <motion.a
-          href="/resume.pdf"
-          target="_blank"
-          rel="noreferrer"
+          href="/cv.pdf"
+          download // <- Tải file về máy
           className="mt-10 inline-flex items-center gap-2 bg-green-600 px-6 py-3 rounded hover:bg-green-700 transition"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

@@ -16,9 +16,9 @@ const activities = [
     image: a1,
     date: "April 10, 2025",
     duration: "3 hours",
-    location: "Downtown Conference Center",
+    location: "Nguyen Tat Thanh beach, Da Nang",
     description:
-      "Join us for a modern web development workshop covering the latest frameworks, trends, and tools.",
+      "Off with my team to relax and recharge after a busy quarter. Enjoying the, sea, and bears",
   },
   {
     id: 2,
@@ -26,9 +26,9 @@ const activities = [
     image: a2,
     date: "September 1, 2025",
     duration: "Full Day",
-    location: "Riverside Resort",
+    location: "18 Hoa Nam 6, Da Nang",
     description:
-      "A full day retreat designed to strengthen team bonds through activities and collaboration.",
+      "Coding retreat focused on team building and brainstorming new ideas for upcoming projects.",
   },
   {
     id: 3,
@@ -36,19 +36,19 @@ const activities = [
     image: a3,
     date: "June 12, 2024",
     duration: "2 hours",
-    location: "Headquarters Auditorium",
+    location: "Ham Nghi Lake, Da Nang",
     description:
-      "Celebrating the official launch of our latest product line with partners, clients, and media.",
+      "Relaxing by the lake after final exams, celebrating the end of a challenging semester with friends.",
   },
   {
     id: 4,
     title: "Football IT Championship",
     image: a4,
     date: "November 11, 2024",
-    duration: "48 hours",
-    location: "Tech Campus",
+    duration: "1,5 hours",
+    location: "Hoa My Stadium, Da Nang",
     description:
-      "Compete and innovate with like-minded developers in a 48-hour coding marathon.",
+      "Annual football championship for IT students, showcasing skills on and off the field.",
   },
   {
     id: 5,
@@ -56,19 +56,19 @@ const activities = [
     image: a5,
     date: "November 20, 2025",
     duration: "2 hours",
-    location: "Local Coffee Hub",
+    location: "Nguyen Van Troi, Da Nang",
     description:
-      "A casual community meetup for networking, sharing ideas, and discussing future projects.",
+      "Join us for a community meetup to discuss tech trends, share knowledge, and network with fellow developers.",
   },
   {
     id: 6,
     title: "Design and Coding",
     image: a6,
     date: "December 1, 2025",
-    duration: "5 hours",
-    location: "Innovation Lab",
+    duration: "Full Day",
+    location: "110 dh 10 Hoa Giang, Go Noi, Da Nang",
     description:
-      "Solve design challenges rapidly through structured sprint sessions with industry experts.",
+      "A full day event focused on design and coding best practices, featuring workshops and hands-on sessions.",
   },
 ];
 

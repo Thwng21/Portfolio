@@ -11,8 +11,8 @@ const slides = [
     name: "Pham Huu Than Thuong",
     title: "Software Developer",
     desc: "Got a project?",
-    button1: "/contact",
-    button2: "/resume",
+    button1: "/projects",
+    button2: "/about",
   },
   {
     image: altImage,
@@ -31,23 +31,33 @@ const HeroSlider = () => {
 
   const { image, name, title, button1, button2, desc } = slides[index];
 
-  const triangles = Array.from({ length: 20 }); // Tăng số lượng nhiều tam giác hơn
+  const triangles = Array.from({ length: 20 });
 
   return (
     <section className="h-screen pt-20 bg-[#0b0f19] flex items-center justify-center relative overflow-hidden">
-      {/* Nút điều hướng */}
+      {/* Nút điều hướng LUÔN hiện */}
       <button
         onClick={prevSlide}
-        className="absolute left-6 md:left-12 text-green-600 hover:scale-125 transition-transform z-20"
+        className="absolute left-6 md:left-12 text-green-600 hover:scale-125 transition-transform z-30"
       >
         <ChevronLeft size={42} />
       </button>
       <button
         onClick={nextSlide}
-        className="absolute right-6 md:right-12 text-green-600 hover:scale-125 transition-transform z-20"
+        className="absolute right-6 md:right-12 text-green-600 hover:scale-125 transition-transform z-30"
       >
         <ChevronRight size={42} />
       </button>
+
+      {/* Vùng click rộng hơn ở MOBILE */}
+      <div
+        onClick={prevSlide}
+        className="absolute left-0 top-0 w-1/2 h-full md:hidden z-10 cursor-pointer"
+      ></div>
+      <div
+        onClick={nextSlide}
+        className="absolute right-0 top-0 w-1/2 h-full md:hidden z-10 cursor-pointer"
+      ></div>
 
       <AnimatePresence mode="wait">
         <motion.div
@@ -58,18 +68,18 @@ const HeroSlider = () => {
           transition={{ duration: 0.8 }}
           className="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-20 px-6 md:px-20 text-white w-full max-w-6xl relative"
         >
-          {/* Ảnh */}
+          {/* Ảnh với trang trí */}
           <div className="relative w-[240px] md:w-[380px] flex items-center justify-center group">
             {/* Vòng tròn đỏ */}
             <div className="absolute rounded-full border-8 border-red-500 w-full h-full z-10"></div>
 
-            {/* Tam giác xanh lá cây đậm */}
+            {/* Tam giác động */}
             {triangles.map((_, i) => (
               <motion.div
                 key={i}
                 className="absolute w-5 h-5 bg-green-700 opacity-50 clip-triangle"
                 style={{
-                  top: `${Math.random() * 120 - 10}%`, // Cho phép vượt trên và dưới khung
+                  top: `${Math.random() * 120 - 10}%`,
                   left: `${Math.random() * 120 - 10}%`,
                 }}
                 animate={{
@@ -123,7 +133,6 @@ const HeroSlider = () => {
         </motion.div>
       </AnimatePresence>
 
-      {/* Clip-path tam giác */}
       <style>{`
         .clip-triangle {
           clip-path: polygon(50% 0%, 0% 100%, 100% 100%);

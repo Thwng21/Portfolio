@@ -11,7 +11,7 @@ const About = () => {
       whileInView={{ opacity: 1 }}
       viewport={{ once: true }}
       transition={{ duration: 0.8 }}
-      className="h-screen flex flex-col md:flex-row items-center justify-center gap-12 px-8 md:px-20 bg-[#0f1320] text-white"
+      className="h-screen flex flex-col md:flex-row items-center justify-center gap-12 px-8 pt-9 md:px-20 bg-[#0f1320] text-white"
     >
       {/* Left icon */}
       <motion.div

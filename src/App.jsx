@@ -1,10 +1,13 @@
+// src/App.jsx
+
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Aboutme from "./pages/Aboutme";
 import Contact from "./pages/Contact";
 import Projects from "./pages/Projects";
-import Resume from "./pages/Resume";
+import Blog from "./pages/Blog";
+import BlogDetail from "./pages/BlogDetail";
 
 const App = () => {
   return (
@@ -13,9 +16,9 @@ const App = () => {
       <Route path="/about" element={<Aboutme />} />
       <Route path="/contact" element={<Contact />} />
       <Route path="/projects" element={<Projects />} />
-      <Route path="/resume" element={<Resume />} />
-      {/* Thêm các route khác nếu cần */}
-      <Route path="*" element={<Home />} /> {/* Redirect về Home nếu không tìm thấy route */}
+      <Route path="/blog" element={<Blog />} />
+      <Route path="/blog/:id" element={<BlogDetail />} />
+      <Route path="*" element={<Home />} /> {/* Redirect nếu không tìm thấy */}
     </Routes>
   );
 };
